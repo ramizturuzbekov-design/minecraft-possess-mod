@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "possess-mod",
+  "version": "${version}",
+  "name": "Possess Mod",
+  "description": "Control mobs by possessing them - Shift+R to enter/exit",
+  "authors": [
+    "Ramiz"
+  ],
+  "contact": {
+    "homepage": "https://github.com/ramizturuzbekov-design/minecraft-possess-mod",
+    "sources": "https://github.com/ramizturuzbekov-design/minecraft-possess-mod"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ramiz.possess.PossessMod"
+    ],
+    "client": [
+      "com.ramiz.possess.PossessModClient"
+    ]
+  },
+  "mixins": [
+    "possess.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21",
+    "java": ">=21"
+  }
+}
